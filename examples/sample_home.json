@@ -1,0 +1,59 @@
+{
+  "_comment": "Sample output of xhs explore command. 25 home feed cards with V5 new fields (user.xsecToken / cover.urlDefault / cover.urlPre / cover.infoList[2]).",
+  "_example_id": "home_20260627_1800",
+  "_generated_at": "2026-06-27T18:00:00+08:00",
+  "feeds": [
+    {
+      "id": "645786b100000000130067cf",
+      "xsecToken": "ABxxx...",
+      "trackId": "...",
+      "index": 0,
+      "modelType": "note",
+      "exposed": false,
+      "ssrRendered": true,
+      "ignore": false,
+      "noteCard": {
+        "type": "normal",
+        "displayTitle": "为了夏天保存！！！",
+        "user": {
+          "userId": "5a62fe0e4eacab39de541f86",
+          "nickname": "少女爱丽丝",
+          "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/60b102df62fc2931663f79c6.jpg",
+          "xsecToken": "ABxxx..."
+        },
+        "cover": {
+          "fileId": "1000g00820gosesafm0005ou5cnl9t52ii2o6t5o",
+          "width": 1068,
+          "height": 1425,
+          "url": "",
+          "urlDefault": "http://sns-webpic-qc.xhscdn.com/202606271808/2dbd1612d4c611ca5b5d8394fd52d484/1000g00820gosesafm0005ou5cnl9t52ii2o6t5o!nd_dft_wlteh_jpg_3",
+          "urlPre": "http://sns-webpic-qc.xhscdn.com/202606271808/2dbd1612d4c611ca5b5d8394fd52d484/1000g00820gosesafm0005ou5cnl9t52ii2o6t5o!nd_prv_wlteh_jpg_3",
+          "infoList": [
+            {"imageScene": "WB_PRV", "url": "http://...!nd_prv_wlteh_jpg_3"},
+            {"imageScene": "WB_DFT", "url": "http://...!nd_dft_wlteh_jpg_3"}
+          ]
+        },
+        "interactInfo": {
+          "liked": false,
+          "likedCount": "8.5万"
+        }
+      }
+    }
+  ],
+  "categories": [
+    {"id": "homefeed.fashion_v3", "name": "穿搭", "oid": "..."},
+    {"id": "homefeed.food_v3", "name": "美食", "oid": "..."},
+    {"id": "homefeed.cosmetics_v3", "name": "彩妆", "oid": "..."},
+    {"id": "homefeed.movie_and_tv_v3", "name": "影视", "oid": "..."},
+    {"id": "homefeed.career_v3", "name": "职场", "oid": "..."},
+    {"id": "homefeed.love_v3", "name": "情感", "oid": "..."},
+    {"id": "homefeed.household_product_v3", "name": "家居", "oid": "..."},
+    {"id": "homefeed.gaming_v3", "name": "游戏", "oid": "..."},
+    {"id": "homefeed.travel_v3", "name": "旅行", "oid": "..."},
+    {"id": "homefeed.fitness_v3", "name": "健身", "oid": "..."},
+    {"id": "homefeed.video_v3", "name": "视频", "oid": "..."}
+  ],
+  "appSettings": {
+    "_comment": "20 keys, see references/api.md for full list"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_comment": "Sample output of xhs note command. Full note detail with 13 top-level fields and 58 nested fields (V5).",
+  "_example_id": "note_645786b1_20260627",
+  "_generated_at": "2026-06-27T18:00:00+08:00",
+  "_note_url": "https://www.xiaohongshu.com/explore/645786b100000000130067cf?xsec_token=ABxxx&xsec_source=pc_feed",
+  "noteId": "645786b100000000130067cf",
+  "type": "normal",
+  "title": "为了夏天保存！！！",
+  "desc": "全试过了 第二款第三款更好好吃\n无糖无奶油懒人几十秒搞定雪芭🥭🍈\n谁能拒绝这样的味道呢 推荐推荐 太清爽了\n\t\n[赞R][赞R]—做法：\n直接全部扔进可以搅拌均匀的机器里，什么绞肉机 榨汁机破壁机都可以...",
+  "time": 1683500000000,
+  "lastUpdateTime": 1683500000000,
+  "user": {
+    "userId": "5a62fe0e4eacab39de541f86",
+    "nickname": "少女爱丽丝",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/60b102df62fc2931663f79c6.jpg",
+    "xsecToken": "ABxxx..."
+  },
+  "imageList": [
+    {
+      "fileId": "1000g00820gosesafm0005ou5cnl9t52ii2o6t5o",
+      "width": 1068,
+      "height": 1425,
+      "url": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202606271808/2dbd1612d4c611ca5b5d8394fd52d484/1000g00820gosesafm0005ou5cnl9t52ii2o6t5o!nd_dft_wlteh_jpg_3",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202606271808/2dbd1612d4c611ca5b5d8394fd52d484/1000g00820gosesafm0005ou5cnl9t52ii2o6t5o!nd_prv_wlteh_jpg_3",
+      "infoList": [
+        {"imageScene": "WB_PRV", "url": "http://...!nd_prv_wlteh_jpg_3"},
+        {"imageScene": "WB_DFT", "url": "http://...!nd_dft_wlteh_jpg_3"}
+      ],
+      "livePhoto": false,
+      "stream": {},
+      "traceId": ""
+    }
+  ],
+  "tagList": [
+    {"id": "63539d920000000001005788", "name": "我会被文字打动", "type": "topic"}
+  ],
+  "atUserList": [],
+  "interactInfo": {
+    "liked": false,
+    "likedCount": "8.5万",
+    "commentCount": "815",
+    "shareCount": "4386",
+    "collected": false,
+    "collectedCount": "5.8万",
+    "followed": false,
+    "relation": "none"
+  },
+  "shareInfo": {
+    "unShare": false
+  },
+  "xsecToken": "ABxxx..."
+}

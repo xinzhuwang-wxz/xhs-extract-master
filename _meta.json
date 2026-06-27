@@ -1,0 +1,41 @@
+{
+  "name": "xhs-extract-master",
+  "version": "6.1.1",
+  "description": "XHS (小红书) data extraction — atomic, composable, agent-first. 9 independent atoms (resolve/fetch/parse/media + note/user/feed/search/topic) that emit JSON. No login, no API key, no third-party dependency. Whitewipe 5 public URL patterns via INITIAL_STATE parsing + mnsv2 X-s signing (xhshow reverse-engineered).",
+  "author": "Maxen (via Nikki agent)",
+  "license": "MIT",
+  "tags": [
+    "xhs",
+    "xiaohongshu",
+    "data-extraction",
+    "atomic",
+    "composable",
+    "agent-first",
+    "whitewipe",
+    "mnsv2",
+    "initial-state"
+  ],
+  "language": "python",
+  "python_version": ">=3.8",
+  "dependencies": {
+    "requests": ">=2.25.0"
+  },
+  "entry_points": {
+    "cli": "scripts/xhs",
+    "atoms_dir": "scripts/atoms",
+    "python_api": "scripts/xhs_lib",
+    "v4_compat": "scripts/xiaohongshu_extract.py",
+    "v5_scraper": "scripts/xhs_public_scraper.py",
+    "zhagan": "scripts/xhs_zhagan.py",
+    "signer": "scripts/xhs_signer.py"
+  },
+  "atoms": {
+    "tier1_primitives": ["resolve", "fetch", "parse", "media"],
+    "tier2_domain": ["note", "user", "feed", "search", "topic"],
+    "tier3_convenience": ["state", "extract", "categories", "settings"],
+    "legacy": ["explore", "zhagan", "sign", "version"]
+  },
+  "whitewipe_urls": 5,
+  "fields_total": 580,
+  "supersedes": "xiaohongshu-extract (V4, skill_id 7655954747907653668)"
+}

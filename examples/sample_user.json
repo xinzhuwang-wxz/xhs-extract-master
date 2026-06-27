@@ -1,0 +1,61 @@
+{
+  "_comment": "Sample output of xhs user command. Full user profile with 80+ fields (V5).",
+  "_example_id": "user_5a62fe0e_20260627",
+  "_generated_at": "2026-06-27T18:00:00+08:00",
+  "_user_url": "https://www.xiaohongshu.com/user/profile/5a62fe0e4eacab39de541f86",
+  "userPageData": {
+    "basicInfo": {
+      "nickname": "少女爱丽丝",
+      "redId": "272203972",
+      "gender": 1,
+      "ipLocation": "",
+      "desc": "嘻嘻 发现这里了吗...",
+      "images": "https://sns-avatar-qc.xhscdn.com/avatar/60b102df62fc2931663f79c6.jpg?imageView2/2/w/360/format/webp",
+      "imageb": "https://sns-avatar-qc.xhscdn.com/avatar/60b102df62fc2931663f79c6.jpg?imageView2/2/w/540/format/webp"
+    },
+    "interactions": [
+      {"type": "follows", "name": "关注", "count": "10+", "i18nCount": "10+"},
+      {"type": "fans", "name": "粉丝", "count": "1万+", "i18nCount": "10K+"},
+      {"type": "interaction", "name": "获赞与收藏", "count": "1万+", "i18nCount": "10K+"}
+    ],
+    "tags": [
+      {"icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png", "tagType": "info"},
+      {"name": "中国", "tagType": "location"},
+      {"name": "美食博主", "tagType": "profession"}
+    ],
+    "extraInfo": {
+      "fstatus": "none",
+      "blockType": "DEFAULT"
+    },
+    "tabPublic": {
+      "collection": true,
+      "collectionNote": {"lock": false, "count": 0, "display": true},
+      "collectionBoard": {"display": true, "lock": false, "count": 0},
+      "collectionFile": {"display": true, "lock": false, "count": 0}
+    },
+    "result": {"success": true, "code": 0, "message": "成功"}
+  },
+  "notes": [[
+    {
+      "id": "645786b100000000130067cf",
+      "xsecToken": "ABxxx...",
+      "noteCard": {
+        "type": "normal",
+        "displayTitle": "为了夏天保存！！！",
+        "user": {"userId": "5a62fe0e4eacab39de541f86", "nickname": "少女爱丽丝"},
+        "interactInfo": {"likedCount": "8.5万"}
+      }
+    }
+  ]],
+  "collect": [],
+  "activeTab": {
+    "key": 0,
+    "index": 0,
+    "query": "note",
+    "label": "笔记",
+    "lock": false,
+    "subTabs": null,
+    "feedType": 0
+  },
+  "isFetchingNotes": false
+}

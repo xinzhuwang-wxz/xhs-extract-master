@@ -1,0 +1,103 @@
+{
+  "_comment": "Sample output of xhs topic command. 美妆 channel page with 140 fields (V5).",
+  "_example_id": "topic_meizhuang_20260627",
+  "_generated_at": "2026-06-27T18:00:00+08:00",
+  "_topic_url": "https://www.xiaohongshu.com/topic/美妆",
+  "global": {
+    "appSettings": {"_comment": "see sample_home.json for full 20-key list"},
+    "visitMobileFromAndroidWxGuide": false,
+    "androidWxWebId": "",
+    "shareContext": {},
+    "supportWebp": true,
+    "acceptLanguageFromHeader": "zh-CN,zh;q=0.9",
+    "language": "zh-CN",
+    "cityPullConfig": {}
+  },
+  "fakeModal": {
+    "fakeModalVisible": false,
+    "modalAppendParams": {},
+    "enableFakeModal": false,
+    "launchSuccessCallback": null
+  },
+  "noteData": {
+    "routeQuery": {"_comment": "see references/api.md"},
+    "data": {},
+    "config": {},
+    "flags": {},
+    "serverFlags": {},
+    "initializedLaunchOpenAppTag": "",
+    "openTagMetaData": {},
+    "collectionData": {},
+    "realUserId": "",
+    "hasError": false
+  },
+  "profile": {
+    "userInfo": {
+      "follows": 0,
+      "fans": 0,
+      "likeAndCollect": 0,
+      "nickname": "",
+      "images": "",
+      "bannerImage": "",
+      "desc": "",
+      "redId": ""
+    },
+    "noteCollectionList": [],
+    "noteData": [],
+    "notePage": 1,
+    "categoryInfo": [],
+    "sortType": [],
+    "goodsCardList": [],
+    "tab": "note",
+    "activeTab": "0",
+    "showBottomBar": true,
+    "canShowExpand": false,
+    "jumpBackLink": ""
+  },
+  "notFoundPage": {
+    "noteType": ""
+  },
+  "home": {
+    "video": {
+      "src": "",
+      "videoFullScreen": false,
+      "width": 0,
+      "poster": ""
+    },
+    "showBottomBar": false,
+    "category": {
+      "name": "美妆",
+      "oid": "..."
+    },
+    "banners": [],
+    "filters": [
+      {"name": "推荐", "id": "..."},
+      {"name": "视频", "id": "..."},
+      {"name": "直播", "id": "..."},
+      {"name": "护肤", "id": "..."},
+      {"name": "彩妆", "id": "..."},
+      {"name": "香水", "id": "..."},
+      {"name": "美容仪器", "id": "..."},
+      {"name": "医美", "id": "..."},
+      {"name": "美甲", "id": "..."},
+      {"name": "美发", "id": "..."},
+      {"name": "配饰", "id": "..."},
+      {"name": "穿搭", "id": "..."}
+    ],
+    "page": 1,
+    "notes": [],
+    "pages": [],
+    "isOver": true,
+    "scrollBusy": false,
+    "arrowIcon": "arrow-right",
+    "currentTabIndex": 0,
+    "currentUser": {},
+    "isGray": false,
+    "filterName": ""
+  },
+  "expFlags": {
+    "flags": {},
+    "serverFlags": {},
+    "expGroups": {}
+  }
+}

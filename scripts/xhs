@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""
+xhs - 统一 CLI 入口 (v6.1.0 Anthropic 风格重构 + Progressive Enhancement)
+
+按子命令路由到原子能力脚本。每个 subcommand 都暴露为独立的 Python 脚本，
+agent 可以单独调用，也可以通过本入口统一调度。
+"""
+import argparse
+import sys
+import subprocess
+from pathlib import Path
+
+SCRIPTS_DIR = Path(__file__).parent
+ATOMS_DIR = SCRIPTS_DIR / "atoms"
+
+
+def _run_atom(atom_name: str, args: list) -> int:
+    cmd = [sys.executable, str(ATOMS_DIR / f"{atom_name}.py")] + args
+    try:
+        r = subprocess.run(cmd, check=False)
+        return r.returncode
+    except KeyboardInterrupt:
+        return 130
+
+
+# Tier 1
+def cmd_resolve(args): return _run_atom("resolve", args)
+def cmd_fetch(args): return _run_atom("fetch", args)
+def cmd_parse(args): return _run_atom("parse", args)
+def cmd_media(args): return _run_atom("media", args)
+
+# Tier 2
+def cmd_note(args): return _run_atom("note", args)
+def cmd_user(args): return _run_atom("user", args)
+def cmd_feed(args): return _run_atom("feed", args)
+def cmd_search(args): return _run_atom("search", args)
+def cmd_topic(args): return _run_atom("topic", args)
+
+# Tier 3
+def cmd_state(args): return _run_atom("parse", args)
+def cmd_extract(args):
+    cmd = [sys.executable, str(SCRIPTS_DIR / "xiaohongshu_extract.py")] + args
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except KeyboardInterrupt:
+        return 130
+def cmd_categories(args):
+    cmd = [sys.executable, str(SCRIPTS_DIR / "xhs_public_scraper.py"), "categories"] + args
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except KeyboardInterrupt:
+        return 130
+def cmd_settings(args):
+    cmd = [sys.executable, str(SCRIPTS_DIR / "xhs_public_scraper.py"), "settings"] + args
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except KeyboardInterrupt:
+        return 130
+
+# Legacy
+def cmd_explore(args): return _run_atom("feed", args)
+def cmd_zhagan(args):
+    cmd = [sys.executable, str(SCRIPTS_DIR / "xhs_zhagan.py"), "--url", "all"] + args
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except KeyboardInterrupt:
+        return 130
+def cmd_sign(args):
+    cmd = [sys.executable, str(SCRIPTS_DIR / "xhs_signer.py"), "--info"] + args
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except KeyboardInterrupt:
+        return 130
+def cmd_version(args):
+    from xhs_lib import __version__
+    print(f"xhs-extract-master v{__version__}")
+    print(f"scripts: {SCRIPTS_DIR}")
+    print(f"atoms: {ATOMS_DIR}")
+    print(f"  Tier 1: resolve / fetch / parse / media")
+    print(f"  Tier 2: note / user / feed / search / topic")
+    print(f"  Tier 3: state / extract / categories / settings")
+    print(f"  Legacy: explore / zhagan / sign / version")
+    return 0
+
+
+SUBCOMMANDS = {
+    "resolve": cmd_resolve, "fetch": cmd_fetch, "parse": cmd_parse, "media": cmd_media,
+    "note": cmd_note, "user": cmd_user, "feed": cmd_feed, "search": cmd_search, "topic": cmd_topic,
+    "state": cmd_state, "extract": cmd_extract, "categories": cmd_categories, "settings": cmd_settings,
+    "explore": cmd_explore, "zhagan": cmd_zhagan, "sign": cmd_sign, "version": cmd_version,
+}
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        prog="xhs",
+        description=(
+            "XHS extraction skill (v6.1.0) — atomic capabilities for agents.\n"
+            "Each subcommand is an independent Python script under scripts/atoms/.\n"
+            "Mix and match freely; no auto-downloads unless you ask."
+        ),
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    sub = parser.add_subparsers(dest="subcommand", required=True, metavar="<subcommand>")
+    help_text = {
+        "resolve": "Tier1: shortlink expand + URL classify",
+        "fetch":   "Tier1: fetch HTML to local file",
+        "parse":   "Tier1: parse INITIAL_STATE from HTML",
+        "media":   "Tier1: download media (image/video/audio)",
+        "note":    "Tier2: extract one note (no auto-download)",
+        "user":    "Tier2: extract user profile + notes tabs",
+        "feed":    "Tier2: extract homepage feeds",
+        "search":  "Tier2: extract search results",
+        "topic":   "Tier2: extract topic page",
+        "state":   "Tier3: resolve+fetch+parse → state JSON",
+        "extract": "Tier3: full state dump (v5 compat)",
+        "categories": "Tier3: homepage channel categories",
+        "settings":   "Tier3: appSettings (ICP/aiSearchConfig/...)",
+        "explore": "Legacy: alias for feed",
+        "zhagan":  "Legacy: exhaustive state dumper (v4 demo)",
+        "sign":    "Legacy: xhshow signing info",
+        "version": "print version info",
+    }
+    for name, handler in SUBCOMMANDS.items():
+        sub.add_parser(name, help=help_text.get(name, name))
+    args, remaining = parser.parse_known_args()
+    return SUBCOMMANDS[args.subcommand](remaining)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
