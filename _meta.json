@@ -1,7 +1,7 @@
 {
   "name": "xhs-extract-master",
   "version": "6.1.1",
-  "description": "XHS (小红书) data extraction — atomic, composable, agent-first. 9 independent atoms (resolve/fetch/parse/media + note/user/feed/search/topic) that emit JSON. No login, no API key, no third-party dependency. Whitewipe 5 public URL patterns via INITIAL_STATE parsing + mnsv2 X-s signing (xhshow reverse-engineered).",
+  "description": "XHS (小红书) data extraction — atomic, composable, agent-first. 9 independent atoms (resolve/fetch/parse/media + note/user/feed/search/topic) that emit JSON. No login, no API key, no third-party dependency. Access 5 public URL patterns via INITIAL_STATE parsing + mnsv2 X-s signing (xhshow reverse-engineered).",
   "author": "Maxen (via Nikki agent)",
   "license": "MIT",
   "tags": [

@@ -10,7 +10,7 @@
 
 9 independent **atoms** (`resolve` / `fetch` / `parse` / `media` + `note` / `user` /
 `feed` / `search` / `topic`) that each emit JSON. No login, no API key, and no
-third-party dependency required for the core path — it whitewipes 5 public URL
+third-party dependency required for the core path — it accesses 5 public URL
 patterns via `INITIAL_STATE` parsing plus `mnsv2` `X-s` signing (xhshow,
 reverse-engineered).
 
